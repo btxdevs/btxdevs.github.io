@@ -1,0 +1,140 @@
+/* btxdevs.github.io — style carried over from the old site (Audiowide wordmark, Lato body,
+   Montserrat headings, light page with a dark header and footer), with the app's teal accent.
+   Fonts are self-hosted (SIL Open Font License), so no request goes to Google Fonts. */
+
+@font-face { font-family: "Audiowide"; font-display: swap; font-weight: 400;
+  src: url("fonts/audiowide-webfont.woff2") format("woff2"), url("fonts/audiowide-webfont.woff") format("woff"); }
+@font-face { font-family: "Lato"; font-display: swap; font-weight: 300; src: url("fonts/lato-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-display: swap; font-weight: 400; src: url("fonts/lato-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-display: swap; font-weight: 700; src: url("fonts/lato-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-display: swap; font-weight: 700; src: url("fonts/montserrat-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --accent: #168d8d;
+  --accent-dark: #0f6b6b;
+  --bg: #ffffff;
+  --bg-soft: #f5f5f5;
+  --text: #666666;
+  --heading: #3a3a3a;
+  --line: #e6e6e6;
+  --dark: #212121;
+  --dark-2: #2b2b2b;
+  --on-dark: #eff1ef;
+  --on-dark-muted: #a8a8a8;
+  --radius: 6px;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #52bfbb;
+    --accent-dark: #80d5d1;
+    --bg: #161616;
+    --bg-soft: #1f1f1f;
+    --text: #b9b9b9;
+    --heading: #eeeeee;
+    --line: #333333;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 300 17px/1.7 "Lato", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #fff; }
+h1, h2, h3 {
+  font-family: "Montserrat", "Lato", sans-serif; font-weight: 700; color: var(--heading);
+  line-height: 1.15; letter-spacing: -0.01em;
+}
+strong, b, th { font-weight: 700; color: var(--heading); }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: var(--accent-dark); }
+img { max-width: 100%; }
+code { font-size: 0.9em; }
+
+.wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+/* Dark header and footer, as on the old site */
+.site-header { background: var(--dark); }
+.site-header .wrap { display: flex; align-items: center; gap: 16px; min-height: 68px; flex-wrap: wrap; }
+.logo {
+  font-family: "Audiowide", sans-serif; font-size: 1.5rem; letter-spacing: 0.04em;
+  color: #fff; text-decoration: none; text-transform: uppercase;
+}
+.logo span { color: var(--accent); }
+.logo:hover { color: #fff; }
+.nav { margin-left: auto; display: flex; gap: 22px; }
+.nav a {
+  color: var(--on-dark-muted); text-decoration: none; font-weight: 400;
+  text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.08em;
+}
+.nav a:hover, .nav a[aria-current="page"] { color: #fff; }
+@media (prefers-color-scheme: light) { .site-header .logo span { color: #52bfbb; } }
+
+.site-footer { background: var(--dark); color: var(--on-dark-muted); margin-top: 72px; padding: 32px 0 40px; font-size: 0.92rem; }
+.site-footer .wrap { display: flex; gap: 14px 28px; flex-wrap: wrap; align-items: center; }
+.site-footer a { color: var(--on-dark); text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.site-footer .logo { font-size: 1.05rem; }
+
+/* Hero band */
+.hero { background: var(--bg-soft); border-bottom: 1px solid var(--line); padding: 64px 0 56px; text-align: center; }
+.hero h1 { font-size: clamp(2rem, 5vw, 2.9rem); margin: 0 0 14px; }
+.hero p { font-size: 1.2rem; margin: 0 auto; max-width: 36em; }
+
+/* Section titles with the old site's small underline */
+.section-title { text-align: center; margin: 56px 0 28px; }
+.section-title h2 { font-size: 1.7rem; margin: 0; text-transform: uppercase; letter-spacing: 0.03em; }
+.section-title h2::after { content: ""; display: block; width: 56px; height: 3px; background: var(--accent); margin: 14px auto 0; }
+
+/* App cards */
+.cards { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.card {
+  background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px; display: flex; flex-direction: column; gap: 12px; text-align: center; align-items: center;
+}
+.card img.icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 4px 16px rgb(0 0 0 / 0.15); }
+.card h3 { margin: 4px 0 0; font-size: 1.25rem; }
+.card p { margin: 0; }
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; font-size: 0.95rem; margin-top: auto; }
+
+.badge img { height: 56px; width: auto; display: block; }
+.button {
+  display: inline-block; padding: 11px 22px; border-radius: var(--radius); text-decoration: none;
+  font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;
+  background: var(--accent); color: #fff; border: 2px solid var(--accent);
+}
+.button:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+.button.secondary { background: transparent; color: var(--accent); }
+.button.secondary:hover { color: #fff; background: var(--accent); }
+.buttons { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 22px; }
+
+/* App page */
+.app-hero { background: var(--bg-soft); border-bottom: 1px solid var(--line); padding: 48px 0; }
+.app-hero .wrap { display: flex; gap: 30px; align-items: center; flex-wrap: wrap; }
+.app-hero img.icon { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 6px 24px rgb(0 0 0 / 0.18); }
+.app-hero h1 { margin: 0 0 6px; font-size: clamp(1.9rem, 4.5vw, 2.5rem); }
+.app-hero p { margin: 0; font-size: 1.1rem; }
+.features { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); padding: 0; list-style: none; margin: 0; }
+.features li { border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 18px; }
+.features strong { display: block; margin-bottom: 4px; font-family: "Montserrat", sans-serif; }
+.center { text-align: center; }
+
+/* Documents (privacy, terms) */
+.doc-head { background: var(--bg-soft); border-bottom: 1px solid var(--line); padding: 44px 0 32px; }
+.doc-head h1 { font-size: clamp(1.9rem, 4.5vw, 2.4rem); margin: 0 0 8px; }
+.doc-head p { margin: 0; }
+.doc { padding-top: 12px; font-weight: 400; }  /* long legal text: regular weight reads better than 300 */
+.doc h2 { font-size: 1.3rem; margin: 40px 0 10px; }
+.doc h3 { font-size: 1.05rem; margin: 24px 0 6px; }
+.doc li { margin: 4px 0; }
+.doc table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+.doc th, .doc td { border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
+.doc th { background: var(--bg-soft); }
+.summary { background: var(--bg-soft); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 16px 20px; margin-top: 24px; }
+.summary ul { margin: 6px 0 0; padding-left: 20px; }
