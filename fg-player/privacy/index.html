@@ -29,7 +29,7 @@
   <div class="doc-head">
     <div class="wrap">
       <h1>Privacy policy</h1>
-      <p>FG Player · Effective 2 December 2026</p>
+      <p>FG Player · Effective 3 December 2026</p>
     </div>
   </div>
 
@@ -56,6 +56,12 @@
       generates the extra frames on your device's GPU while it plays them. Your videos are never modified and
       never sent to us or to anyone else.
     </p>
+    <p>
+      If you use <em>Export Smooth Video</em>, the app decodes the video, generates the extra frames and encodes
+      a new video file entirely on your device. The new file is saved to your <code>Movies/FG Player</code>
+      folder, where it is visible to your gallery and other apps like any video you save. While it works the
+      app shows a notification with its progress; it uploads nothing.
+    </p>
 
     <h2>2. Streams and the built-in browser</h2>
     <p>
@@ -70,6 +76,14 @@
       detected video, its address, together with the page address and the cookies needed to play it, is passed
       to the app's player on your device. None of this leaves your device except in the requests to the site
       itself.
+    </p>
+    <p>
+      <strong>Resolver plugins.</strong> Separate apps can offer to find playable streams for certain websites.
+      FG Player uses a plugin only if it is installed on your device and you turn it on in the browser's
+      <em>Resolver plugins</em> setting (all are off by default). When you open a page that a turned-on plugin
+      handles, FG Player passes that page's address to the plugin on your device and receives the stream
+      addresses it finds. Plugins are made by third parties, not by btxdevs, and they handle what they
+      receive under their own privacy policies.
     </p>
 
     <h2>3. Ad and tracker blocker</h2>
@@ -95,7 +109,8 @@
       <li>your settings (such as smoothness, display mode, playback speed and the ad blocker switch),</li>
       <li>a list of recently played videos and links, which you can clear on the home screen,</li>
       <li>the built-in browser's cookies, cache and site data, like any browser,</li>
-      <li>the downloaded ad-blocking filter lists.</li>
+      <li>the downloaded ad-blocking filter lists,</li>
+      <li>which resolver plugins you turned on.</li>
     </ul>
     <p>
       This information is not included in Android backups. Uninstalling the app, or clearing its storage in
@@ -115,11 +130,14 @@
       <tbody>
         <tr><td>Internet</td><td>To play streams, load web pages in the built-in browser and update the ad-blocking filter lists.</td></tr>
         <tr><td>Network state</td><td>Used by the video player to pick a stream quality that suits your connection type (Wi-Fi or mobile).</td></tr>
+        <tr><td>Notifications</td><td>To show the progress of an export and tell you when it is done. You can deny it; exporting still works.</td></tr>
+        <tr><td>Foreground service, wake lock</td><td>To keep exporting while the screen is off or you use other apps, until it finishes or you cancel it.</td></tr>
       </tbody>
     </table>
     <p>
       The app does not request permission to read your videos or files: it can only access the videos you
-      pick or open with it.
+      pick or open with it. Exported videos are written to your Movies folder through Android's media
+      store, which needs no storage permission.
     </p>
 
     <h2>8. Children</h2>
