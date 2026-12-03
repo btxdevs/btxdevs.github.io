@@ -44,8 +44,9 @@
       <strong>In short</strong>
       <ul>
         <li>Your text, the speech made from it and the voices you clone stay on your device. They are never uploaded.</li>
-        <li>We (btxdevs) don't collect, store or sell any personal data. There are no accounts, no ads and no analytics.</li>
-        <li>The app goes online only to download voice models from Hugging Face.</li>
+        <li>We (btxdevs) don't collect, store or sell any personal data. There are no accounts and no analytics.</li>
+        <li>The app shows one native ad from Google AdMob, which collects some device data to show and measure ads, with your consent where the law requires it.</li>
+        <li>Besides the ad, the app goes online only to download voice models from Hugging Face.</li>
       </ul>
     </div>
 
@@ -74,17 +75,51 @@
       from <a href="https://huggingface.co/btxev3/pocket-tts-onnx">Hugging Face</a> (huggingface.co), where they
       are hosted. These requests contain no personal data, but like any web request they reveal your IP address
       to Hugging Face, which handles it under its own <a href="https://huggingface.co/privacy">privacy policy</a>.
-      The app makes no other network requests.
+      Apart from the ad (section 4), the app makes no other network requests.
     </p>
 
-    <h2>4. Data we collect</h2>
+    <h2>4. Advertising</h2>
     <p>
-      None. The app has no accounts, no ads, no analytics and no crash reporting, and btxdevs runs no servers that
-      receive data from the app. The speech engine it uses (ONNX Runtime) can send usage reports; this is turned
-      off in Voicelet.
+      The app shows one native ad, on its main screen, served by <strong>Google AdMob</strong> (Google LLC /
+      Google Ireland Limited). To show ads, limit how often you see them, measure them and prevent fraud, the
+      Google Mobile Ads SDK may collect and process:
+    </p>
+    <ul>
+      <li>the advertising ID of your device,</li>
+      <li>your IP address and approximate location derived from it,</li>
+      <li>device and app information (model, operating system version, language, app version),</li>
+      <li>interactions with ads (views and taps), and diagnostic information about ad performance.</li>
+    </ul>
+    <p>
+      On recent Android versions the SDK may also use Android's Privacy Sandbox features (such as Topics and
+      attribution reporting). This data goes to Google, not to us, and is handled under
+      <a href="https://policies.google.com/privacy">Google's privacy policy</a> and
+      <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.
+      Your text, the speech made from it and your voices are never shared with Google or any ad network.
+    </p>
+    <h3>Your choices</h3>
+    <ul>
+      <li>
+        <strong>Consent.</strong> In the European Economic Area, the United Kingdom, Switzerland and other regions
+        where it is required, the app asks for your consent with Google's consent form before personalised ads
+        are shown. You can review or change your choice at any time in the app under
+        <em>Settings → Ad privacy options</em>.
+      </li>
+      <li>
+        <strong>Advertising ID.</strong> You can reset or delete your advertising ID, or opt out of
+        personalised ads, in your Android settings (<em>Settings → Privacy → Ads</em>, or
+        <em>Google → Ads</em> depending on the device).
+      </li>
+    </ul>
+
+    <h2>5. Data we collect</h2>
+    <p>
+      None. The app has no accounts, no analytics and no crash reporting of its own, and btxdevs runs no servers
+      that receive data from the app. The speech engine it uses (ONNX Runtime) can send usage reports; this is
+      turned off in Voicelet. Data processed by Google for advertising is described in section 4.
     </p>
 
-    <h2>5. Information stored on your device</h2>
+    <h2>6. Information stored on your device</h2>
     <p>
       The app keeps, in its private storage on your device:
     </p>
@@ -99,13 +134,14 @@
       included in Android backups. Uninstalling the app, or clearing its storage in Android's settings, deletes it.
     </p>
 
-    <h2>6. Permissions</h2>
+    <h2>7. Permissions</h2>
     <table>
       <thead><tr><th>Permission</th><th>Why</th></tr></thead>
       <tbody>
         <tr><td>Internet, network state</td><td>To download voice models, and to wait for a connection before a download starts.</td></tr>
         <tr><td>Microphone</td><td>To record a voice sample for cloning, only when you tap Record.</td></tr>
         <tr><td>Notifications, foreground service</td><td>To show the progress of a model download, which keeps running if you leave the app.</td></tr>
+        <tr><td>Advertising ID, basic phone state, wake lock</td><td>Added by the Google Mobile Ads SDK to load, show and measure ads.</td></tr>
       </tbody>
     </table>
     <p>
@@ -113,25 +149,26 @@
       clips only where you choose.
     </p>
 
-    <h2>7. Children</h2>
+    <h2>8. Children</h2>
     <p>
       The app is not directed at children under 13 (or the minimum age in your country), and we do not
       knowingly collect data from children.
     </p>
 
-    <h2>8. Security and retention</h2>
+    <h2>9. Security and retention</h2>
     <p>
       Because we collect no personal data, we store none. What the app stores on your device stays there until
-      you delete it or uninstall the app.
+      you delete it or uninstall the app. Data processed by Google for advertising is retained according to
+      Google's policies.
     </p>
 
-    <h2>9. Changes to this policy</h2>
+    <h2>10. Changes to this policy</h2>
     <p>
       If this policy changes, the new version will be published on this page with a new effective date.
       Significant changes will also be mentioned in the app's release notes on Google Play.
     </p>
 
-    <h2>10. Contact</h2>
+    <h2>11. Contact</h2>
     <p>
       Questions or requests about privacy: <a href="mailto:btxdevs@gmail.com?subject=Privacy%20-%20Voicelet">btxdevs@gmail.com</a>.
     </p>
