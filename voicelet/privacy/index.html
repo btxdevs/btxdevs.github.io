@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — Voicelet</title>
+  <meta name="description" content="Privacy policy of the Voicelet Android app.">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="preload" href="/assets/fonts/audiowide-webfont.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    /* The app's violet instead of the site's default teal. */
+    :root { --accent: #6d28d9; --accent-dark: #5b21b6; }
+    @media (prefers-color-scheme: dark) { :root { --accent: #c4b5fd; --accent-dark: #ddd6fe; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">btx<span>devs</span></a>
+      <nav class="nav">
+        <a href="/voicelet/">Voicelet</a>
+        <a href="/voicelet/privacy/" aria-current="page">Privacy</a>
+        <a href="/voicelet/terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="doc-head">
+    <div class="wrap">
+      <h1>Privacy policy</h1>
+      <p>Voicelet · Effective 3 December 2026</p>
+    </div>
+  </div>
+
+  <main class="wrap doc">
+
+    <p>
+      This policy covers the Android app <strong>Voicelet</strong> (<code>com.btxdev.voicelet</code>)
+      published by btxdevs on Google Play.
+    </p>
+
+    <div class="summary">
+      <strong>In short</strong>
+      <ul>
+        <li>Your text, the speech made from it and the voices you clone stay on your device. They are never uploaded.</li>
+        <li>We (btxdevs) don't collect, store or sell any personal data. There are no accounts, no ads and no analytics.</li>
+        <li>The app goes online only to download voice models from Hugging Face.</li>
+      </ul>
+    </div>
+
+    <h2>1. Your text and the speech made from it</h2>
+    <p>
+      The voice models run on your device: the text you type and the speech generated from it never leave it.
+      Every clip you generate is kept in the app's History, on your device, until you delete it. A clip leaves
+      your device only when you share it with another app or save it to a place you choose.
+    </p>
+
+    <h2>2. Cloned voices and the microphone</h2>
+    <p>
+      To clone a voice you record a short sample with the microphone or pick an audio file. The app asks for
+      the microphone only when you tap Record, and records only while you record. The sample, and the voice
+      data made from it, are processed and stored on your device; they are never uploaded.
+    </p>
+    <p>
+      Clone a voice only with the explicit and lawful consent of its owner, and never present generated speech
+      as a genuine recording of a real person. The app asks you to confirm consent every time you clone a voice
+      and stores that confirmation with the voice, on your device.
+    </p>
+
+    <h2>3. Model downloads</h2>
+    <p>
+      The voice models are not included in the app. The app downloads them, and the list of available models,
+      from <a href="https://huggingface.co/btxev3/pocket-tts-onnx">Hugging Face</a> (huggingface.co), where they
+      are hosted. These requests contain no personal data, but like any web request they reveal your IP address
+      to Hugging Face, which handles it under its own <a href="https://huggingface.co/privacy">privacy policy</a>.
+      The app makes no other network requests.
+    </p>
+
+    <h2>4. Data we collect</h2>
+    <p>
+      None. The app has no accounts, no ads, no analytics and no crash reporting, and btxdevs runs no servers that
+      receive data from the app. The speech engine it uses (ONNX Runtime) can send usage reports; this is turned
+      off in Voicelet.
+    </p>
+
+    <h2>5. Information stored on your device</h2>
+    <p>
+      The app keeps, in its private storage on your device:
+    </p>
+    <ul>
+      <li>the voice models you downloaded,</li>
+      <li>the clips in History, with their text,</li>
+      <li>your cloned voices (the sample, the voice data made from it, its name and your consent confirmation),</li>
+      <li>your settings and the result of the speed test (your phone's model name and speed figures).</li>
+    </ul>
+    <p>
+      You can delete clips in History, cloned voices in Voices and models in Models. This information is not
+      included in Android backups. Uninstalling the app, or clearing its storage in Android's settings, deletes it.
+    </p>
+
+    <h2>6. Permissions</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Internet, network state</td><td>To download voice models, and to wait for a connection before a download starts.</td></tr>
+        <tr><td>Microphone</td><td>To record a voice sample for cloning, only when you tap Record.</td></tr>
+        <tr><td>Notifications, foreground service</td><td>To show the progress of a model download, which keeps running if you leave the app.</td></tr>
+      </tbody>
+    </table>
+    <p>
+      The app does not request permission to read your files: it can only open audio files you pick, and saves
+      clips only where you choose.
+    </p>
+
+    <h2>7. Children</h2>
+    <p>
+      The app is not directed at children under 13 (or the minimum age in your country), and we do not
+      knowingly collect data from children.
+    </p>
+
+    <h2>8. Security and retention</h2>
+    <p>
+      Because we collect no personal data, we store none. What the app stores on your device stays there until
+      you delete it or uninstall the app.
+    </p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>
+      If this policy changes, the new version will be published on this page with a new effective date.
+      Significant changes will also be mentioned in the app's release notes on Google Play.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+      Questions or requests about privacy: <a href="mailto:btxdevs@gmail.com?subject=Privacy%20-%20Voicelet">btxdevs@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="logo" href="/">btx<span>devs</span></a>
+      <span>© 2026 btxdevs</span>
+      <a href="/voicelet/">Voicelet</a>
+      <a href="/voicelet/terms/">Terms and conditions</a>
+      <a href="mailto:btxdevs@gmail.com">btxdevs@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
