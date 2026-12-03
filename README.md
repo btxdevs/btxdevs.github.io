@@ -11,6 +11,8 @@ Static site for btxdevs apps, served by GitHub Pages from the repository `btxdev
 | `/audio-compressor/terms/` | Terms and conditions |
 | `/ai-image-upscaler/` | AI Image Upscaler page (indigo accent set per page in a `<style>` block) |
 | `/ai-image-upscaler/privacy/`, `/ai-image-upscaler/terms/` | Its privacy policy and terms (linked from the app's About screen and the Play listing) |
+| `/fg-player/` | FG Player page (sky-blue accent set per page in a `<style>` block) |
+| `/fg-player/privacy/`, `/fg-player/terms/` | Its privacy policy and terms (linked from the app's About screen) |
 | `/m4a-ac-privacy-policy.html`, `/m4a-ac-terms-conditions.html` | Redirects for the links in app versions 1.x — keep them |
 | `/app-ads.txt` | AdMob publisher verification (pub-4325112874268124) |
 
