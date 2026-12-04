@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — MD Vault</title>
+  <meta name="description" content="Privacy policy of the MD Vault Android app.">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="preload" href="/assets/fonts/audiowide-webfont.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">btx<span>devs</span></a>
+      <nav class="nav">
+        <a href="/md-vault/">MD Vault</a>
+        <a href="/md-vault/privacy/" aria-current="page">Privacy</a>
+        <a href="/md-vault/terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="doc-head">
+    <div class="wrap">
+      <h1>Privacy policy</h1>
+      <p>MD Vault · Effective 4 December 2026</p>
+    </div>
+  </div>
+
+  <main class="wrap doc">
+
+    <p>
+      This policy covers the Android app <strong>MD Vault</strong> (<code>com.btxdev.mdvault</code>)
+      published by btxdevs on Google Play.
+    </p>
+
+    <div class="summary">
+      <strong>In short</strong>
+      <ul>
+        <li>Your notes, images, folders, encryption keys, and action history stay on your device. They are never uploaded to us or any third party.</li>
+        <li>We (btxdevs) do not collect, store, or sell any personal data. There are no accounts, no ads, no analytics, and no crash-reporting SDKs.</li>
+        <li>The app uses the internet only when you import Markdown containing web image URLs (optional setting) or explicitly insert an image from a web URL.</li>
+      </ul>
+    </div>
+
+    <h2>1. Your notes and files</h2>
+    <p>
+      MD Vault is designed to work completely offline. All notes, embedded images (stored in local
+      <code>.zip</code> bundles), Archive folders, Trash items, and action history records are kept in
+      the app's private storage on your device. A note or converted file (PDF, Word, Excel, or image)
+      leaves the app only when you explicitly export or share it using Android's system picker or share sheet.
+    </p>
+
+    <h2>2. Protected notes and encryption</h2>
+    <p>
+      If you enable Protected Notes, protected note bundles are encrypted locally on your device using
+      AES-256-GCM. Your Global Password is never sent anywhere and is never stored in plain text; if you
+      enable Fingerprint / Device Lock, the wrapped vault key is protected by Android's KeyStore on your
+      device. Because no copy of your password or key is stored outside your device, btxdevs cannot
+      recover forgotten passwords or decrypt your notes.
+    </p>
+
+    <h2>3. Network requests</h2>
+    <p>
+      MD Vault makes no background network requests and connects to no btxdevs servers. The app uses an
+      internet connection only when:
+    </p>
+    <ul>
+      <li>you import a Markdown file containing remote image URLs (<code>https://</code>) while <em>Download remote images into ZIP</em> is enabled in Settings, or</li>
+      <li>you explicitly enter a web image URL in the editor or tap <em>Retry</em> on an uncached web image.</li>
+    </ul>
+    <p>
+      Those requests go directly from your device to the image host specified in your Markdown document,
+      which may receive your IP address under that host's own privacy policy. You can turn off automatic
+      remote image downloading at any time in <em>Settings → Import &amp; ZIP Bundles</em>.
+    </p>
+
+    <h2>4. Data we collect</h2>
+    <p>
+      None. MD Vault has no user accounts, no advertising SDK, no analytics, and no third-party telemetry.
+      btxdevs operates no servers that receive data from the app.
+    </p>
+
+    <h2>5. Information stored on your device</h2>
+    <p>
+      The app keeps the following locally in its private storage:
+    </p>
+    <ul>
+      <li>your Markdown notes and their embedded image <code>.zip</code> bundles,</li>
+      <li>your folder structure, tags, Trash bin, and local action history database,</li>
+      <li>your reader, conversion, and security preferences, and (if enabled) your local encryption metadata.</li>
+    </ul>
+    <p>
+      Android cloud backup (<code>allowBackup</code>) is disabled. Uninstalling the app or clearing its
+      storage in Android settings permanently deletes all local app data.
+    </p>
+
+    <h2>6. Permissions</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Internet, network state</td><td>Optional downloading of remote web image URLs referenced in your Markdown notes so they can be embedded for offline reading.</td></tr>
+      </tbody>
+    </table>
+    <p>
+      MD Vault does not request broad storage permission: it accesses only the files, folders, or photos
+      you explicitly pick through Android's system file picker, photo picker, or share intents.
+    </p>
+
+    <h2>7. Children</h2>
+    <p>
+      The app is not directed at children under 13 (or the minimum age in your country), and we do not
+      knowingly collect data from children.
+    </p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be published on this page with a new effective date.
+      Significant changes will also be noted in the app's Google Play release notes.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Questions or requests about privacy: <a href="mailto:btxdevs@gmail.com?subject=Privacy%20-%20MD%20Vault">btxdevs@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="logo" href="/">btx<span>devs</span></a>
+      <span>© 2026 btxdevs</span>
+      <a href="/md-vault/">MD Vault</a>
+      <a href="/md-vault/terms/">Terms and conditions</a>
+      <a href="mailto:btxdevs@gmail.com">btxdevs@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
